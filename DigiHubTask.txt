@@ -1,0 +1,14 @@
+Ilk olaraq frontda bezi visual deyisiklikler eledim.(meselen logolar,gunes modundaki rengin sehifeye uygunlasmasi,nomre ve email deyisikliye,title hissesine logo elave olunmasi)
+
+Entity-lər genişləndirildi, Category.ImageUrl kimi field-lər əlavə olundu.
+
+Təxminən 75 endpointlik geniş backend strukturu planlandı və böyük hissəsi üçün controller/DTO kodları yazıldı.
+
+Admin üçün ayrıca controllerlər ayrıldı: products, brands, categories, orders, users, reports, dashboard.
+
+Seed sistemi hazırlandı: brand, category, product, PcPart, admin user avtomatik əlavə olunur.
+
+
+Daha sonra back terefine elave elediyim endpointleri fronta uygunlasdirdim.
+
+Hemcinin visual olaraq daha yaxsi gorunmesi ucun lazimsiz yazilari professional olaraq deyisdirdim.
